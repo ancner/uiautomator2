@@ -1,0 +1,19 @@
+[project]
+name = "phoneflow"
+version = "0.1.0"
+description = "用简单 Python 流程批量操作 Android 手机"
+requires-python = ">=3.11"
+dependencies = ["uiautomator2>=3.2,<4", "adbutils>=2.9,<3", "requests>=2.32,<3", "opencv-python-headless>=4.10,<5", "numpy>=2,<3", "pillow>=10,<13"]
+
+[project.scripts]
+phoneflow = "phoneflow.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

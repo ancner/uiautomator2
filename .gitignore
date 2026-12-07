@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+reports/
+studio_data/
+studio.stdout.log
+studio.stderr.log
+*.egg-info/
